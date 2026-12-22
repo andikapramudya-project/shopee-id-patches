@@ -44,9 +44,3 @@ kemungkinan besar cocok, tetapi sebaiknya diverifikasi terhadap APK Indonesia.
   aplikasi bisa melanggar ketentuan Shopee dan berisiko bagi akun; pembaruan
   juga tidak datang lewat Play Store. Gunakan dengan tanggung jawab sendiri.
 - Untuk penggunaan pribadi dan pembelajaran.
-
-## Lisensi & kredit
-
-Patch asli dibuat oleh [toidicakhia](https://github.com/toidicakhia/morphe-app-patches).
-Repo ini mempertahankan lisensi aslinya: **GPL-3.0 + AGPL-3.0-or-later**
-(lihat `LICENSE`, `LICENSES/`, dan `NOTICE`).
