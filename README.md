@@ -1,9 +1,7 @@
 # Shopee ID patches
 
 Kumpulan patch ramping untuk **Shopee Indonesia** (`com.shopee.id`), dipakai
-dengan [Morphe](https://github.com/MorpheApp). Repo ini adalah versi ringkas
-(fork) dari [toidicakhia/morphe-app-patches](https://github.com/toidicakhia/morphe-app-patches),
-hanya berisi dua patch:
+dengan [Morphe](https://github.com/MorpheApp). Repo ini hanya berisi dua patch:
 
 - **Remove ads** — menyembunyikan kartu iklan bersponsor dan slot iklan di
   Shopee Live pada beranda, serta mematikan penyegaran iklan live. Tujuannya
@@ -13,8 +11,8 @@ hanya berisi dua patch:
   GApps / de-Googled). **Hanya berguna** jika HP-mu tidak punya layanan Google
   resmi; di HP normal patch ini tidak perlu dan bisa menimbulkan masalah.
 
-Patch untuk aplikasi lain, serta patch yang melewati pengaman Shopee
-(SSL pinning, deteksi root) dan bot koin/Farm, sengaja **tidak** disertakan.
+Patch lain, serta patch yang melewati pengaman Shopee
+(SSL pinning, deteksi root) dan bot koin/Farm, sengaja **tidak** disertakan untuk publik.
 
 ## Versi yang didukung
 
