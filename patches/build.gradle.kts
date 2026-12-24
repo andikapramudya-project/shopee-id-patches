@@ -3,7 +3,7 @@ group = "me.toidicakhia"
 patches {
     about {
         name = "Shopee ID patches"
-        description = "Remove ads and MicroG-RE support for Shopee Indonesia (com.shopee.id). " +
+        description = "Remove ads, privacy and login fixes for Shopee Indonesia (com.shopee.id). " +
             "Slimmed-down fork of toidicakhia's patches."
         source = "https://github.com/andikapramudya-project/shopee-id-patches"
         author = "andikapramudya-project (patches by toidicakhia)"
